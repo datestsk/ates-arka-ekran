@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "1.40",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.40/ATESArkaEkran.apk",
-  "changelog": "İlk girişte model seçimi, Pro ekranında kırpılmadan sığdırma, Shizuku bağlantı uyarısı ve güncel Gist koleksiyonu."
+  "versionCode": 41,
+  "versionName": "1.41",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.41/ATESArkaEkran.apk",
+  "changelog": "Pro modellerinde fotoğraf ve videoların üst-alt boşluk bırakmadan görünür arka ekran alanını doldurması düzeltildi."
 }
