@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "1.39",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.39/ATESArkaEkran.apk",
-  "changelog": "Arka ekran görüntüleyicisine ayrı başlatılmış ön plan servisi eklendi; son uygulamalardan kapatma ve servis yaşam döngüsü kaydı geliştirildi."
+  "versionCode": 40,
+  "versionName": "1.40",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.40/ATESArkaEkran.apk",
+  "changelog": "İlk girişte model seçimi, Pro ekranında kırpılmadan sığdırma, Shizuku bağlantı uyarısı ve güncel Gist koleksiyonu."
 }
