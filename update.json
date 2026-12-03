@@ -1,6 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "1.41",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.41/ATESArkaEkran.apk",
-  "changelog": "Pro modellerinde fotoğraf ve videoların üst-alt boşluk bırakmadan görünür arka ekran alanını doldurması düzeltildi."
+  "versionCode": 42,
+  "versionName": "1.42",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.42/ATESArkaEkran.apk",
+  "changelog": "Mİ Rear: kamera kesiti dahil tam ekran, turuncu premium tema, bağlantıya göre Shizuku menüsü ve sessiz arka plan.",
+  "mandatory": true
 }
