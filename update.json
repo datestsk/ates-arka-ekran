@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "1.44",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.44/ATESArkaEkran.apk",
-  "changelog": "Arama eylemleri, ilk açılış izinleri ve Xiaomi selfie geçişi.",
+  "versionCode": 45,
+  "versionName": "1.45",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.45/ATESArkaEkran.apk",
+  "changelog": "Üç bağımsız bildirim ve arama görünümü, katmanlı kartlar ve premium arayüz.",
   "mandatory": true
 }
