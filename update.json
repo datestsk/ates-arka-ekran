@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.42",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.42/ATESArkaEkran.apk",
-  "changelog": "Mİ Rear: kamera kesiti dahil tam ekran, turuncu premium tema, bağlantıya göre Shizuku menüsü ve sessiz arka plan.",
+  "versionCode": 43,
+  "versionName": "1.43",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.43/ATESArkaEkran.apk",
+  "changelog": "Bildirim kartları, arama bildirimleri, medya düzenleme ve Shizuku görünümü.",
   "mandatory": true
 }
