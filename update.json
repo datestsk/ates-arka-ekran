@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "1.47",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.47/ATESArkaEkran.apk",
-  "changelog": "Akıcı bildirim kaydırma, arama kartı yerleşimi, bağımsız arka ekran bildirimi ve hızlı selfie dönüşü.",
+  "versionCode": 48,
+  "versionName": "1.48",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.48/ATESArkaEkran.apk",
+  "changelog": "Bağımsız bildirim penceresi, genişletilebilir mesajlar, yazı boyutu ve canlı önizleme, yeni logo.",
   "mandatory": true
 }
