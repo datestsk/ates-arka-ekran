@@ -1,7 +1,7 @@
 {
-  "versionCode": 45,
-  "versionName": "1.45",
-  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.45/ATESArkaEkran.apk",
-  "changelog": "Üç bağımsız bildirim ve arama görünümü, katmanlı kartlar ve premium arayüz.",
+  "versionCode": 46,
+  "versionName": "1.46",
+  "apkUrl": "https://github.com/datestsk/ates-arka-ekran/releases/download/v1.46/ATESArkaEkran.apk",
+  "changelog": "Canlı tema aktarımı ve arka ekran bildirim/arama testleri.",
   "mandatory": true
 }
